@@ -47,7 +47,7 @@ Before diving in, make sure you have:
 1. **Get your API key** from [OpenRouter Dashboard](https://openrouter.ai/keys)
 2. **Clone this repository**:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/geomathewjoseph/openrouter-workshop.git
    cd openrouter-workshop
    ```
 3. **Install dependencies**:
@@ -283,3 +283,4 @@ Thanks for participating in the OpenRouter workshop! We hope this guide helps yo
 ---
 
 *Made with ❤️ for the OpenRouter community*
+
