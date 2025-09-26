@@ -1,0 +1,42 @@
+{
+  "name": "openrouter-workshop",
+  "version": "1.0.0",
+  "description": "A beginner-friendly guide to getting started with OpenRouter API",
+  "main": "examples/javascript_basic.js",
+  "scripts": {
+    "start": "node examples/javascript_basic.js",
+    "exercise1": "node exercises/exercise_1.js",
+    "exercise2": "node exercises/exercise_2.js",
+    "exercise3": "node exercises/exercise_3.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "openrouter",
+    "ai",
+    "api",
+    "workshop",
+    "tutorial",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "OpenRouter Workshop Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/openrouter-workshop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/openrouter-workshop/issues"
+  },
+  "homepage": "https://github.com/your-username/openrouter-workshop#readme"
+}

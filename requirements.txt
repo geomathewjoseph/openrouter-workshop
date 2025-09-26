@@ -1,0 +1,26 @@
+# OpenRouter Workshop Dependencies
+# Python packages required for the workshop examples and exercises
+
+# HTTP requests library
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Optional: For enhanced functionality
+# Uncomment if you want to use these features
+
+# For async requests (advanced examples)
+# aiohttp>=3.8.0
+
+# For data analysis and visualization
+# pandas>=2.0.0
+# matplotlib>=3.7.0
+
+# For web interface (if building web apps)
+# flask>=2.3.0
+# streamlit>=1.28.0
+
+# For testing
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
