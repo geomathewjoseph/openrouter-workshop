@@ -243,7 +243,7 @@ We welcome contributions to make this workshop guide even better! Here's how you
 ### 💡 Suggesting Improvements
 - Have ideas for new exercises or examples?
 - Want to improve existing content?
-- [Start a discussion](https://github.com/your-username/openrouter-workshop/discussions)
+- [Start a discussion](https://github.com/geomathewjoseph/openrouter-workshop/discussions)
 
 ### 🔧 Making Changes
 1. **Fork the repository**
@@ -283,4 +283,5 @@ Thanks for participating in the OpenRouter workshop! We hope this guide helps yo
 ---
 
 *Made with ❤️ for the OpenRouter community*
+
 
